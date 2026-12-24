@@ -1,0 +1,15 @@
+# ReactorGainOpt — Python dependencies
+# Tested with Python 3.10.19 (exact versions this repository was last run with).
+#
+#   pip install -r requirements.txt
+#
+# Optional packages NOT needed for the main pipeline:
+#   python-pptx==1.0.2  — viz/final/assemble_pptx.py (final PPTX assembly)
+#   imageio-ffmpeg==0.8.2 — viz/final/make_p14_animation.py (mp4 encoding)
+#   Pillow is installed with matplotlib; viz/final/make_final_figs.py imports it directly
+#   legacy/make_midterm_pptx.py (archived) also uses python-pptx
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+numba==0.65.1
