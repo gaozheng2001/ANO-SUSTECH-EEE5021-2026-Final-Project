@@ -3,7 +3,7 @@
 > **定稿标题（上报用）**：管式反应器中的空间变反应速率分布的代理辅助优化
 > *Surrogate-Assisted Optimization of Spatially Varying Reaction-Rate Profiles*
 >
-> 期末 Project（单人组，课程 ANO 2026 秋）。公开仓库：<https://github.com/gaozheng2001/ANO-SUSTECH-EEE5021-2026-Final-Project>。**本目录是独立 git 仓库**（主仓库 ANO 不追踪它，见文末「Git 工作流」）。
+> 期末 Project（单人组，课程 ANO 2026 秋）。仓库地址：<https://github.com/gaozheng2001/ANO-SUSTECH-EEE5021-2026-Final-Project>。
 
 ## 一句话
 
@@ -85,7 +85,7 @@ python tests/verify_opt.py --quick             # 单流程自检（~1 min）
 
 ## Git 工作流
 
-- 本目录是独立 git 仓库（主仓库 ANO 不追踪它，其 `.gitignore` 里是 `/Project/ReactorGainOpt/`）；公开仓库地址：<https://github.com/gaozheng2001/ANO-SUSTECH-EEE5021-2026-Final-Project>。
+- 本仓库的地址：<https://github.com/gaozheng2001/ANO-SUSTECH-EEE5021-2026-Final-Project>。
 - **追踪**：`code/`（Python 实现）、`docs/`（研发过程记录）、`README.md`、`TODO.md`、`LICENSE`（MIT）。
   忽略：`report/`（汇报交付物，含姓名/学号，本地保管、不随仓库发布）、`figures/`、`data/`、`logs/` 的运行产物、
   LaTeX 中间件、`pages300/`（见 `.gitignore`）。
